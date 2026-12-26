@@ -11,7 +11,7 @@ All credit goes to the [original Shelfmark app](https://github.com/calibrain/she
 ## Install on umbrelOS
 
 1. Open the App Store on your umbrelOS device and add a community app store.
-2. Enter this repository URL: `https://github.com/telskamp/shelfmark-umbrel`
-3. Open the Telskamp App Store, select Shelfmark, and install it.
+2. Enter this repository URL: `https://github.com/BANAANGA/shelfmark-umbrel`
+3. Open the Banaanga App Store, select Shelfmark, and install it.
 
 This is an independently maintained community package, not an official Umbrel App Store listing.
