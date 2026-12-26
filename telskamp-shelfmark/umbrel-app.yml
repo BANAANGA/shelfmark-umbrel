@@ -2,7 +2,7 @@ manifestVersion: 1.1
 id: telskamp-shelfmark
 category: files
 name: Shelfmark
-version: "v1.4.0"
+version: "v1.9.1"
 tagline: A handy book search and download manager for your e-books.
 icon: icon.svg
 description: >-
@@ -20,10 +20,25 @@ gallery:
   - https://raw.githubusercontent.com/Calibrain/shelfmark/93210960326f99d731b3f3f91722cf2ebebf1bfd/README_images/search-results.png
 submitter: sjaak
 releaseNotes: >-
-  Initial community app store release, packaging Shelfmark v1.4.0.
+  Updates Shelfmark from v1.4.0 to v1.9.1.
 
 
-  See the upstream release notes at https://github.com/calibrain/shelfmark/releases/tag/v1.4.0.
+  Highlights:
+
+  - New release sources: Soulseek (slskd), Jackett, OceanofPDF and Webshare.cz
+
+  - New metadata providers: Deutsche Nationalbibliothek and Databáze knih
+
+  - Optional Hardcover wishlist sync with automatic downloads
+
+  - In-library badges and a report of missing volumes in your series
+
+  - Clearer activity cards and download error messages
+
+  - Security and bug fixes
+
+
+  See the upstream release notes at https://github.com/calibrain/shelfmark/releases.
 path: ""
 defaultUsername: ""
 defaultPassword: ""
