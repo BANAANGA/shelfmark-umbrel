@@ -1,17 +1,30 @@
 # Shelfmark for Umbrel
 
-This is a test build of Shelfmark for Umbrel.
+An Umbrel community app store that packages [Shelfmark](https://github.com/calibrain/shelfmark), a book search and download manager.
 
-This build was vibecoded: assembled with AI prompts, human vibes, and a healthy respect for copy-paste.
+**Packaged version:** v1.9.1 (amd64 and arm64)
 
-![Original fantasy meme: One does not simply deploy Shelfmark](data/shelfmark-meme.svg)
-
-All credit goes to the [original Shelfmark app](https://github.com/calibrain/shelfmark) and its developers. They cooked; this repo just put the plate in an Umbrel-shaped box. 🍽️
-
-## Install on umbrelOS
+## Install
 
 1. Open the App Store on your umbrelOS device and add a community app store.
-2. Enter this repository URL: `https://github.com/telskamp/shelfmark-umbrel`
-3. Open the Telskamp App Store, select Shelfmark, and install it.
+2. Enter this repository URL: `https://github.com/BANAANGA/shelfmark-umbrel`
+3. Open the Banaanga App Store, select Shelfmark, and install it.
 
-This is an independently maintained community package, not an official Umbrel App Store listing.
+## Details
+
+| | |
+| --- | --- |
+| Port | `8084` |
+| Downloaded books | Umbrel's shared downloads folder (`data/storage/downloads`) |
+| App settings | `config` in the app's data folder |
+
+Back up the `config` folder before updating or uninstalling the app.
+
+## Documentation
+
+- [Shelfmark documentation](https://github.com/calibrain/shelfmark/tree/main/docs)
+- [Shelfmark release notes](https://github.com/calibrain/shelfmark/releases)
+
+## Credits
+
+Shelfmark is developed by [calibrain and contributors](https://github.com/calibrain/shelfmark). This is an independently maintained community package, not an official Umbrel App Store listing.

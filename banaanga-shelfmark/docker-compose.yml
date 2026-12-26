@@ -3,11 +3,11 @@ version: "3.7"
 services:
   app_proxy:
     environment:
-      APP_HOST: telskamp-shelfmark_app_1
+      APP_HOST: banaanga-shelfmark_app_1
       APP_PORT: 8084
 
   app:
-    image: ghcr.io/calibrain/shelfmark:latest@sha256:4ef757349c3c7a7d90ba95b1e2a46ce4dd460a4776efbcf2aa1b1c476e7d5de5
+    image: ghcr.io/calibrain/shelfmark:v1.9.1@sha256:6dfa08d02fa72876f3420d39ab482dbe9613a09998d00048dd9ae26b5a297267
     restart: on-failure
     stop_grace_period: 1m
     environment:
